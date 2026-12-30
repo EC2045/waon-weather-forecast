@@ -1,4 +1,12 @@
 # UTF-8 translations
+weather.synced=Actualizado: {time}
+weather.offline=Pronóstico sin conexión: {time}
+weather.then={before}, luego {after}
+weather.occasional={before} con {after} ocasional
+weather.briefly={before} con un breve período de {after}
+weather.todayDescription=Para hoy en Waon Jinkoku se prevé {condition}. Se esperan vientos suaves y humedad estable.
+weather.report=【Pronóstico de Waon Jinkoku】\nCondiciones: {condition}\nTemperatura: mínima {min} / máxima {max}\n#TiempoEnWaonJinkoku #Midius
+曇り=nublado
 1. 発音=1. Pronunciación
 100 °M (和順)=100 °M (japonés)
 125.0 °M 以上=125,0 °M o más

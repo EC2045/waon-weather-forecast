@@ -1,4 +1,12 @@
 # UTF-8 translations
+weather.synced=업데이트: {time}
+weather.offline=오프라인 예보: {time}
+weather.then={before}, 이후 {after}
+weather.occasional={before}, 때때로 {after}
+weather.briefly={before}, 한때 {after}
+weather.todayDescription=오늘 와온 진코쿠의 날씨는 {condition}입니다. 바람과 습도는 대체로 안정적일 전망입니다.
+weather.report=【와온 진코쿠 일기예보】\n날씨: {condition}\n기온: 최저 {min} / 최고 {max}\n#와온진코쿠날씨 #미디우스
+曇り=흐림
 1. 発音=1. 발음
 100 °M (和順)=100 °M (일본 순)
 125.0 °M 以上=125.0 °M 이상
@@ -112,7 +120,7 @@ API取得に失敗したため、補正デモデータを使用します:=API �
 文法を見る →=문법 보기 →
 文法書=문법서
 文章作成エリア=문장 작성 영역
-明後日=내일
+明後日=모레
 明日=내일
 明朝体=명나라 몸
 晴=맑음

@@ -1,4 +1,11 @@
 # UTF-8; escaped key=value
+weather.synced=同期完了: {time}
+weather.offline=オフライン予測: {time}
+weather.then={before}のち{after}
+weather.occasional={before}時々{after}
+weather.briefly={before}一時{after}
+weather.todayDescription=本日の和温陣国は「{condition}」の見込みです。風速・湿度ともに比較的穏やかな大気状態が予測されています。
+weather.report=【和温陣国 天気予報】\n状況: {condition}\n気温: 最低 {min} / 最高 {max}\n#和温陣国の天気 #中氏
 説明=説明
 概要=概要
 文法=文法

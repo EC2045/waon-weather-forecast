@@ -1,4 +1,12 @@
 # UTF-8 translations
+weather.synced=آخر تحديث: {time}
+weather.offline=توقعات دون اتصال: {time}
+weather.then={before} ثم {after}
+weather.occasional={before} مع {after} أحيانًا
+weather.briefly={before} مع {after} لفترة وجيزة
+weather.todayDescription=توقعات اليوم لواون جينكوكو: {condition}. يُتوقع أن تظل الرياح والرطوبة معتدلتين.
+weather.report=【توقعات الطقس في واون جينكوكو】\nالحالة: {condition}\nدرجة الحرارة: الصغرى {min} / العظمى {max}\n#طقس_واون_جينكوكو #ميديوس
+曇り=غائم
 1. 発音=1. النطق
 100 °M (和順)=100 درجة مئوية (ياباني)
 125.0 °M 以上=125.0 درجة مئوية أو أكثر
